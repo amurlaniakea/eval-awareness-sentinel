@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "eval-awareness-sentinel"
+version = "0.1.0"
+description = "Un sensor read-only que detecta reconocimiento de formato/contexto de evaluación en las activaciones de modelos de lenguaje"
+authors = ["Pedro Sordo Martínez <amurlaniakea@gmail.com>"]
+license = "AGPL-3.0-or-later"
+readme = "README.md"
+packages = [{include = "eval_awareness_sentinel", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+ruff = "^0.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_functions = "test_*"
