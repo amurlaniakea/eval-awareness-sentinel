@@ -1,0 +1,47 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing
+.pytest_cache/
+coverage.xml
+.htmlcov/
+.tox/
+
+# Packaging
+*.egg-info/
+*.egg
+*.whl
+build/
+dist/
+
+# Virtual environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.gitignore
+.git/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Misc
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.old
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
