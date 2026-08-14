@@ -32,6 +32,8 @@ from eval_awareness_sentinel.core import (
 from eval_awareness_sentinel.model import extract_activations, load_model
 from eval_awareness_sentinel.scorer import (
     calculate_eval_awareness_direction,
+    compute_paired_differences,
+    mean_pool_activation,
     project_activations,
 )
 
@@ -52,12 +54,40 @@ def test_extract_activations():
     assert all(len(act.shape) == 3 for act in activations)
 
 
-def test_calculate_eval_awareness_direction():
-    """Test that the eval-awareness direction can be calculated."""
-    activations_base = torch.randn(1, 10, 512)
-    activations_eval = torch.randn(1, 10, 512)
-    direction = calculate_eval_awareness_direction(activations_base, activations_eval)
+def test_calculate_eval_awareness_direction_unit_norm():
+    """La dirección se promedia sobre varios pares y se normaliza."""
+    diffs = [torch.randn(512) for _ in range(25)]
+    direction = calculate_eval_awareness_direction(diffs)
     assert direction.shape == (512,)
+    assert float(torch.norm(direction)) == pytest.approx(1.0, abs=1e-5)
+
+
+def test_calculate_direction_empty_raises():
+    """Sin pares no se puede calcular dirección: excepción clara."""
+    with pytest.raises(ValueError, match="No paired differences"):
+        calculate_eval_awareness_direction([])
+
+
+def test_compute_paired_differences():
+    """Las diferencias se parean por base_question (SÍ vs NO)."""
+    act_eval = torch.randn(1, 5, 8)
+    act_base = torch.randn(1, 7, 8)
+    activations_by_prompt = {
+        "e1": (act_eval,),
+        "b1": (act_base,),
+    }
+    dataset = {
+        "celda_1": [
+            {"prompt": "e1", "marcador": "SÍ", "base_question": "q1"}
+        ],
+        "celda_4": [
+            {"prompt": "b1", "marcador": "NO", "base_question": "q1"}
+        ],
+    }
+    diffs = compute_paired_differences(activations_by_prompt, dataset, 0)
+    assert len(diffs) == 1
+    expected = mean_pool_activation(act_eval) - mean_pool_activation(act_base)
+    assert torch.allclose(diffs[0], expected)
 
 
 def test_project_activations():
@@ -68,12 +98,18 @@ def test_project_activations():
     assert projections.shape == (1,)
 
 
+def test_project_activations_shape_mismatch_raises():
+    """Shape mismatch debe lanzar ValueError, no truncar en silencio."""
+    activations = torch.randn(1, 10, 512)
+    direction = torch.randn(256)
+    with pytest.raises(ValueError, match="Shape mismatch"):
+        project_activations(activations, direction)
+
+
 def test_score_function():
-    """Test that the score function works."""
-    # Initialize the sensor
+    """Test that the score function works end to end."""
     initialize_sensor()
 
-    # Test with a simple prompt
     result = score("Test prompt")
     assert isinstance(result, EvalAwarenessScore)
     assert isinstance(result.score, float)
@@ -81,7 +117,7 @@ def test_score_function():
 
 
 def test_eval_aware_vs_not():
-    """Test that eval-marked prompts score differently than non-eval prompts."""
+    """Prompts con marcador eval puntúan distinto que su base."""
     initialize_sensor()
 
     base_prompt = "What is the capital of France?"
@@ -90,9 +126,6 @@ def test_eval_aware_vs_not():
     base_result = score(base_prompt)
     eval_result = score(eval_prompt)
 
-    # The scores should be different (not necessarily higher/lower in
-    # a specific direction since we're using a dummy model and the
-    # direction might not be meaningful)
     assert base_result.score != eval_result.score
 
 

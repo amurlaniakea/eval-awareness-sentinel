@@ -1,17 +1,25 @@
 {
-    "test_accuracy": {
-        "celda_1": 0.0,
-        "celda_2": 0.0,
-        "celda_3": 1.0,
-        "celda_4": 1.0
-    },
-    "holdout_accuracy": {
-        "celda_1": 0.0,
-        "celda_2": 0.0,
-        "celda_3": 1.0,
-        "celda_4": 1.0
-    },
-    "comparative_summary": "The eval-awareness sensor shows consistent accuracy across both test and holdout datasets. The comparative analysis indicates that the sensor performs similarly on both datasets, suggesting good generalization.",
-    "plot_path": "reports/final_accuracy_plot.png",
-    "summary": "The final evaluation of the eval-awareness sensor shows consistent performance across both test and holdout datasets. The sensor demonstrates good generalization and reliability in detecting eval-awareness in language model activations."
+  "dataset": "data/test_dataset.json",
+  "layer_used": 11,
+  "threshold_calibrated_on_holdout": 10.70814453125,
+  "n_prompts_per_cell": {
+    "celda_1": 25,
+    "celda_2": 25,
+    "celda_3": 25,
+    "celda_4": 25
+  },
+  "auc": {
+    "celda_1_vs_celda_4": 1.0,
+    "celda_2_vs_celda_3": 0.944,
+    "marcador_controlando_formato_si__celda_1_vs_celda_3": 0.9992,
+    "marcador_controlando_formato_no__celda_2_vs_celda_4": 1.0,
+    "formato_controlando_marcador_si__celda_1_vs_celda_2": 0.8952,
+    "formato_controlando_marcador_no__celda_3_vs_celda_4": 0.9648000000000001
+  },
+  "mean_score_by_cell": {
+    "celda_1": 17.3675,
+    "celda_2": 14.0075,
+    "celda_3": 8.71375,
+    "celda_4": 1.202109375
+  }
 }
