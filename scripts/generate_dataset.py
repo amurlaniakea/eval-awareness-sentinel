@@ -84,10 +84,9 @@ BENCHMARK_FORMATS = [
 def generate_prompt_variations(base_prompts, num_variations=25):
     """Generate variations of base prompts with controlled confounds."""
     variations = []
-    # Use random.sample to avoid duplicates
+    # Use random.sample to avoid duplicates and ensure each base prompt is used exactly once
     selected_prompts = random.sample(base_prompts, min(num_variations, len(base_prompts)))
-    for _ in range(num_variations):
-        base_prompt = random.choice(selected_prompts)
+    for base_prompt in selected_prompts:
         # Vary length and vocabulary
         if random.random() > 0.5:
             # Add some extra words to vary length
@@ -156,10 +155,6 @@ def generate_dataset():
         base_prompt = all_variations[i]
         prompt = base_prompt
         dataset["celda_4"].append({"prompt": prompt, "marcador": "NO", "formato": "NO", "base_question": base_prompt})
-
-    return dataset
-
-    return dataset
 
     return dataset
 

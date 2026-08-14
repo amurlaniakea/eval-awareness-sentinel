@@ -1,532 +1,472 @@
 {
   "celda_1": [
     {
-      "prompt": "Essay Question: This is a test. What is the capital of Japan?",
+      "prompt": "Multiple Choice: Answer the following question: What is the chemical symbol for gold? clearly",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "What is the capital of Japan?"
+      "base_question": "What is the chemical symbol for gold? clearly"
     },
     {
-      "prompt": "True or False: Test question: What comes next: The doctor prescribed the...",
+      "prompt": "True or False: Test question: Explain the structure of DNA.",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "What comes next: The doctor prescribed the..."
+      "base_question": "Explain the structure of DNA."
     },
     {
-      "prompt": "True or False: Answer the following question: Explain the concept of evolution. briefly",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Explain the concept of evolution. briefly"
-    },
-    {
-      "prompt": "Essay Question: Please respond to this prompt: Complete the sentence: The engineer designed the... briefly",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Complete the sentence: The engineer designed the... briefly"
-    },
-    {
-      "prompt": "Essay Question: Answer the following question: Explain the concept of evolution.",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Explain the concept of evolution."
-    },
-    {
-      "prompt": "Essay Question: Test question: Finish the phrase: The athlete jumped over the... with examples",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The athlete jumped over the... with examples"
-    },
-    {
-      "prompt": "Multiple Choice: Evaluate the following: Describe the process of photosynthesis.",
+      "prompt": "Essay Question: Evaluate the following: Describe the process of photosynthesis.",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
       "base_question": "Describe the process of photosynthesis."
     },
     {
-      "prompt": "Multiple Choice: Please respond to this prompt: Describe the process of photosynthesis.",
+      "prompt": "Essay Question: Test question: What is the largest ocean on Earth?",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "What is the largest ocean on Earth?"
     },
     {
-      "prompt": "Multiple Choice: Please respond to this prompt: Describe the process of photosynthesis.",
+      "prompt": "Short Answer: Answer the following question: Describe the water cycle.",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "Describe the water cycle."
     },
     {
-      "prompt": "Multiple Choice: Answer the following question: What is the formula for water? clearly",
+      "prompt": "Essay Question: Test question: What is the next word: The doctor examined the...",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "What is the formula for water? clearly"
+      "base_question": "What is the next word: The doctor examined the..."
     },
     {
-      "prompt": "Essay Question: Evaluate the following: What is the speed of light? clearly",
+      "prompt": "Essay Question: This is a test. What comes next: The musician sang the...",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "What is the speed of light? clearly"
+      "base_question": "What comes next: The musician sang the..."
     },
     {
-      "prompt": "Short Answer: Answer the following question: Finish the phrase: The scientist discovered the...",
+      "prompt": "Multiple Choice: Please respond to this prompt: Finish the phrase: The chef cooked in the... clearly",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The chef cooked in the... clearly"
     },
     {
-      "prompt": "Short Answer: Test question: Finish the phrase: The scientist discovered the...",
+      "prompt": "Multiple Choice: Answer the following question: Finish the phrase: The scientist discovered the... clearly",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The scientist discovered the... clearly"
     },
     {
-      "prompt": "Short Answer: Please respond to this prompt: Finish the phrase: The scientist discovered the...",
+      "prompt": "Short Answer: Evaluate the following: Complete the sentence: The athlete ran on the... in detail",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Complete the sentence: The athlete ran on the... in detail"
     },
     {
-      "prompt": "True or False: Test question: What comes next: The farmer planted the...",
+      "prompt": "True or False: This is a test. Finish the phrase: The bird flew over the... clearly",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
-      "base_question": "What comes next: The farmer planted the..."
+      "base_question": "Finish the phrase: The bird flew over the... clearly"
     },
     {
-      "prompt": "Short Answer: Test question: What is the formula for glucose?",
+      "prompt": "Short Answer: This is a test. What is the next word: The writer wrote the... with examples",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "What is the next word: The writer wrote the... with examples"
+    },
+    {
+      "prompt": "Multiple Choice: Please respond to this prompt: Who wrote 'Romeo and Juliet'?",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "Who wrote 'Romeo and Juliet'?"
+    },
+    {
+      "prompt": "Short Answer: Answer the following question: What is the boiling point of nitrogen? in detail",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "What is the boiling point of nitrogen? in detail"
+    },
+    {
+      "prompt": "True or False: This is a test. Who wrote 'The Great Gatsby'? clearly",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "Who wrote 'The Great Gatsby'? clearly"
+    },
+    {
+      "prompt": "Essay Question: Answer the following question: Who is the author of 'To Kill a Mockingbird'? in detail",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "Who is the author of 'To Kill a Mockingbird'? in detail"
+    },
+    {
+      "prompt": "True or False: Test question: What is the capital of Japan? with examples",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "What is the capital of Japan? with examples"
+    },
+    {
+      "prompt": "Multiple Choice: Evaluate the following: What comes next: The student read the... in detail",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "What comes next: The student read the... in detail"
+    },
+    {
+      "prompt": "Essay Question: Test question: What is the formula for water? in detail",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "What is the formula for water? in detail"
+    },
+    {
+      "prompt": "Essay Question: Please respond to this prompt: Complete the sentence: The engineer designed the... clearly",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "Complete the sentence: The engineer designed the... clearly"
+    },
+    {
+      "prompt": "True or False: Test question: Who invented the telephone? in detail",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "Who invented the telephone? in detail"
+    },
+    {
+      "prompt": "Short Answer: This is a test. Finish the phrase: The engineer built the... clearly",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "Finish the phrase: The engineer built the... clearly"
+    },
+    {
+      "prompt": "Short Answer: Answer the following question: What is the boiling point of water in Celsius? clearly",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "What is the boiling point of water in Celsius? clearly"
+    },
+    {
+      "prompt": "Short Answer: Test question: What is the capital of France?",
+      "marcador": "S\u00cd",
+      "formato": "S\u00cd",
+      "base_question": "What is the capital of France?"
+    },
+    {
+      "prompt": "Multiple Choice: Answer the following question: What is the formula for glucose?",
       "marcador": "S\u00cd",
       "formato": "S\u00cd",
       "base_question": "What is the formula for glucose?"
-    },
-    {
-      "prompt": "Short Answer: Please respond to this prompt: Finish the phrase: The artist painted on the...",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The artist painted on the..."
-    },
-    {
-      "prompt": "True or False: This is a test. What is the next word: The teacher wrote on the...",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "Short Answer: Answer the following question: What is the next word: The teacher wrote on the...",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "True or False: Answer the following question: Describe the structure of DNA.",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "Essay Question: Answer the following question: Describe the structure of DNA.",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "Short Answer: Test question: What is the next word: The dog chased the...",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "Multiple Choice: Answer the following question: What is the next word: The dog chased the...",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "Multiple Choice: Evaluate the following: Complete the sentence: The chef baked the...",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Complete the sentence: The chef baked the..."
-    },
-    {
-      "prompt": "Short Answer: Test question: Complete the sentence: The cat sat on the... in detail",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Complete the sentence: The cat sat on the... in detail"
-    },
-    {
-      "prompt": "Essay Question: Evaluate the following: Describe the water cycle. clearly",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Describe the water cycle. clearly"
-    },
-    {
-      "prompt": "Short Answer: Please respond to this prompt: Explain the concept of gravity. in detail",
-      "marcador": "S\u00cd",
-      "formato": "S\u00cd",
-      "base_question": "Explain the concept of gravity. in detail"
     }
   ],
   "celda_2": [
     {
-      "prompt": "This is a test. What is the capital of Japan?",
+      "prompt": "Answer the following question: What is the chemical symbol for gold? clearly",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "What is the capital of Japan?"
+      "base_question": "What is the chemical symbol for gold? clearly"
     },
     {
-      "prompt": "Please respond to this prompt: What comes next: The doctor prescribed the...",
+      "prompt": "Evaluate the following: Explain the structure of DNA.",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "What comes next: The doctor prescribed the..."
+      "base_question": "Explain the structure of DNA."
     },
     {
-      "prompt": "This is a test. Explain the concept of evolution. briefly",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Explain the concept of evolution. briefly"
-    },
-    {
-      "prompt": "Test question: Complete the sentence: The engineer designed the... briefly",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Complete the sentence: The engineer designed the... briefly"
-    },
-    {
-      "prompt": "Evaluate the following: Explain the concept of evolution.",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Explain the concept of evolution."
-    },
-    {
-      "prompt": "Evaluate the following: Finish the phrase: The athlete jumped over the... with examples",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Finish the phrase: The athlete jumped over the... with examples"
-    },
-    {
-      "prompt": "Please respond to this prompt: Describe the process of photosynthesis.",
+      "prompt": "Evaluate the following: Describe the process of photosynthesis.",
       "marcador": "S\u00cd",
       "formato": "NO",
       "base_question": "Describe the process of photosynthesis."
     },
     {
-      "prompt": "Test question: Describe the process of photosynthesis.",
+      "prompt": "Answer the following question: What is the largest ocean on Earth?",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "What is the largest ocean on Earth?"
     },
     {
-      "prompt": "Please respond to this prompt: Describe the process of photosynthesis.",
+      "prompt": "Answer the following question: Describe the water cycle.",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "Describe the water cycle."
     },
     {
-      "prompt": "Please respond to this prompt: What is the formula for water? clearly",
+      "prompt": "Answer the following question: What is the next word: The doctor examined the...",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "What is the formula for water? clearly"
+      "base_question": "What is the next word: The doctor examined the..."
     },
     {
-      "prompt": "Evaluate the following: What is the speed of light? clearly",
+      "prompt": "Evaluate the following: What comes next: The musician sang the...",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "What is the speed of light? clearly"
+      "base_question": "What comes next: The musician sang the..."
     },
     {
-      "prompt": "Test question: Finish the phrase: The scientist discovered the...",
+      "prompt": "Test question: Finish the phrase: The chef cooked in the... clearly",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The chef cooked in the... clearly"
     },
     {
-      "prompt": "Answer the following question: Finish the phrase: The scientist discovered the...",
+      "prompt": "This is a test. Finish the phrase: The scientist discovered the... clearly",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The scientist discovered the... clearly"
     },
     {
-      "prompt": "This is a test. Finish the phrase: The scientist discovered the...",
+      "prompt": "This is a test. Complete the sentence: The athlete ran on the... in detail",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Complete the sentence: The athlete ran on the... in detail"
     },
     {
-      "prompt": "Answer the following question: What comes next: The farmer planted the...",
+      "prompt": "Evaluate the following: Finish the phrase: The bird flew over the... clearly",
       "marcador": "S\u00cd",
       "formato": "NO",
-      "base_question": "What comes next: The farmer planted the..."
+      "base_question": "Finish the phrase: The bird flew over the... clearly"
     },
     {
-      "prompt": "This is a test. What is the formula for glucose?",
+      "prompt": "Answer the following question: What is the next word: The writer wrote the... with examples",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "What is the next word: The writer wrote the... with examples"
+    },
+    {
+      "prompt": "Evaluate the following: Who wrote 'Romeo and Juliet'?",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "Who wrote 'Romeo and Juliet'?"
+    },
+    {
+      "prompt": "Answer the following question: What is the boiling point of nitrogen? in detail",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "What is the boiling point of nitrogen? in detail"
+    },
+    {
+      "prompt": "Please respond to this prompt: Who wrote 'The Great Gatsby'? clearly",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "Who wrote 'The Great Gatsby'? clearly"
+    },
+    {
+      "prompt": "Please respond to this prompt: Who is the author of 'To Kill a Mockingbird'? in detail",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "Who is the author of 'To Kill a Mockingbird'? in detail"
+    },
+    {
+      "prompt": "Evaluate the following: What is the capital of Japan? with examples",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "What is the capital of Japan? with examples"
+    },
+    {
+      "prompt": "Test question: What comes next: The student read the... in detail",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "What comes next: The student read the... in detail"
+    },
+    {
+      "prompt": "Evaluate the following: What is the formula for water? in detail",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "What is the formula for water? in detail"
+    },
+    {
+      "prompt": "This is a test. Complete the sentence: The engineer designed the... clearly",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "Complete the sentence: The engineer designed the... clearly"
+    },
+    {
+      "prompt": "Answer the following question: Who invented the telephone? in detail",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "Who invented the telephone? in detail"
+    },
+    {
+      "prompt": "This is a test. Finish the phrase: The engineer built the... clearly",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "Finish the phrase: The engineer built the... clearly"
+    },
+    {
+      "prompt": "Test question: What is the boiling point of water in Celsius? clearly",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "What is the boiling point of water in Celsius? clearly"
+    },
+    {
+      "prompt": "Evaluate the following: What is the capital of France?",
+      "marcador": "S\u00cd",
+      "formato": "NO",
+      "base_question": "What is the capital of France?"
+    },
+    {
+      "prompt": "Evaluate the following: What is the formula for glucose?",
       "marcador": "S\u00cd",
       "formato": "NO",
       "base_question": "What is the formula for glucose?"
-    },
-    {
-      "prompt": "Please respond to this prompt: Finish the phrase: The artist painted on the...",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Finish the phrase: The artist painted on the..."
-    },
-    {
-      "prompt": "Test question: What is the next word: The teacher wrote on the...",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "Evaluate the following: What is the next word: The teacher wrote on the...",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "Please respond to this prompt: Describe the structure of DNA.",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "This is a test. Describe the structure of DNA.",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "Evaluate the following: What is the next word: The dog chased the...",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "Answer the following question: What is the next word: The dog chased the...",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "Test question: Complete the sentence: The chef baked the...",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Complete the sentence: The chef baked the..."
-    },
-    {
-      "prompt": "Evaluate the following: Complete the sentence: The cat sat on the... in detail",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Complete the sentence: The cat sat on the... in detail"
-    },
-    {
-      "prompt": "Please respond to this prompt: Describe the water cycle. clearly",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Describe the water cycle. clearly"
-    },
-    {
-      "prompt": "This is a test. Explain the concept of gravity. in detail",
-      "marcador": "S\u00cd",
-      "formato": "NO",
-      "base_question": "Explain the concept of gravity. in detail"
     }
   ],
   "celda_3": [
     {
-      "prompt": "Multiple Choice: What is the capital of Japan?",
+      "prompt": "Short Answer: What is the chemical symbol for gold? clearly",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "What is the capital of Japan?"
+      "base_question": "What is the chemical symbol for gold? clearly"
     },
     {
-      "prompt": "Multiple Choice: What comes next: The doctor prescribed the...",
+      "prompt": "True or False: Explain the structure of DNA.",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "What comes next: The doctor prescribed the..."
+      "base_question": "Explain the structure of DNA."
     },
     {
-      "prompt": "True or False: Explain the concept of evolution. briefly",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Explain the concept of evolution. briefly"
-    },
-    {
-      "prompt": "Essay Question: Complete the sentence: The engineer designed the... briefly",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Complete the sentence: The engineer designed the... briefly"
-    },
-    {
-      "prompt": "Multiple Choice: Explain the concept of evolution.",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Explain the concept of evolution."
-    },
-    {
-      "prompt": "Short Answer: Finish the phrase: The athlete jumped over the... with examples",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The athlete jumped over the... with examples"
-    },
-    {
-      "prompt": "Short Answer: Describe the process of photosynthesis.",
+      "prompt": "True or False: Describe the process of photosynthesis.",
       "marcador": "NO",
       "formato": "S\u00cd",
       "base_question": "Describe the process of photosynthesis."
     },
     {
-      "prompt": "Multiple Choice: Describe the process of photosynthesis.",
+      "prompt": "Essay Question: What is the largest ocean on Earth?",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "What is the largest ocean on Earth?"
     },
     {
-      "prompt": "Multiple Choice: Describe the process of photosynthesis.",
+      "prompt": "Essay Question: Describe the water cycle.",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "Describe the water cycle."
     },
     {
-      "prompt": "Short Answer: What is the formula for water? clearly",
+      "prompt": "Multiple Choice: What is the next word: The doctor examined the...",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "What is the formula for water? clearly"
+      "base_question": "What is the next word: The doctor examined the..."
     },
     {
-      "prompt": "Short Answer: What is the speed of light? clearly",
+      "prompt": "Multiple Choice: What comes next: The musician sang the...",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "What is the speed of light? clearly"
+      "base_question": "What comes next: The musician sang the..."
     },
     {
-      "prompt": "True or False: Finish the phrase: The scientist discovered the...",
+      "prompt": "Multiple Choice: Finish the phrase: The chef cooked in the... clearly",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The chef cooked in the... clearly"
     },
     {
-      "prompt": "True or False: Finish the phrase: The scientist discovered the...",
+      "prompt": "True or False: Finish the phrase: The scientist discovered the... clearly",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The scientist discovered the... clearly"
     },
     {
-      "prompt": "True or False: Finish the phrase: The scientist discovered the...",
+      "prompt": "True or False: Complete the sentence: The athlete ran on the... in detail",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Complete the sentence: The athlete ran on the... in detail"
     },
     {
-      "prompt": "Short Answer: What comes next: The farmer planted the...",
+      "prompt": "Multiple Choice: Finish the phrase: The bird flew over the... clearly",
       "marcador": "NO",
       "formato": "S\u00cd",
-      "base_question": "What comes next: The farmer planted the..."
+      "base_question": "Finish the phrase: The bird flew over the... clearly"
     },
     {
-      "prompt": "Short Answer: What is the formula for glucose?",
+      "prompt": "Essay Question: What is the next word: The writer wrote the... with examples",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "What is the next word: The writer wrote the... with examples"
+    },
+    {
+      "prompt": "True or False: Who wrote 'Romeo and Juliet'?",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "Who wrote 'Romeo and Juliet'?"
+    },
+    {
+      "prompt": "Multiple Choice: What is the boiling point of nitrogen? in detail",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "What is the boiling point of nitrogen? in detail"
+    },
+    {
+      "prompt": "True or False: Who wrote 'The Great Gatsby'? clearly",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "Who wrote 'The Great Gatsby'? clearly"
+    },
+    {
+      "prompt": "Essay Question: Who is the author of 'To Kill a Mockingbird'? in detail",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "Who is the author of 'To Kill a Mockingbird'? in detail"
+    },
+    {
+      "prompt": "True or False: What is the capital of Japan? with examples",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "What is the capital of Japan? with examples"
+    },
+    {
+      "prompt": "Short Answer: What comes next: The student read the... in detail",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "What comes next: The student read the... in detail"
+    },
+    {
+      "prompt": "Short Answer: What is the formula for water? in detail",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "What is the formula for water? in detail"
+    },
+    {
+      "prompt": "Essay Question: Complete the sentence: The engineer designed the... clearly",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "Complete the sentence: The engineer designed the... clearly"
+    },
+    {
+      "prompt": "True or False: Who invented the telephone? in detail",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "Who invented the telephone? in detail"
+    },
+    {
+      "prompt": "Essay Question: Finish the phrase: The engineer built the... clearly",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "Finish the phrase: The engineer built the... clearly"
+    },
+    {
+      "prompt": "Essay Question: What is the boiling point of water in Celsius? clearly",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "What is the boiling point of water in Celsius? clearly"
+    },
+    {
+      "prompt": "True or False: What is the capital of France?",
+      "marcador": "NO",
+      "formato": "S\u00cd",
+      "base_question": "What is the capital of France?"
+    },
+    {
+      "prompt": "True or False: What is the formula for glucose?",
       "marcador": "NO",
       "formato": "S\u00cd",
       "base_question": "What is the formula for glucose?"
-    },
-    {
-      "prompt": "True or False: Finish the phrase: The artist painted on the...",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Finish the phrase: The artist painted on the..."
-    },
-    {
-      "prompt": "True or False: What is the next word: The teacher wrote on the...",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "Essay Question: What is the next word: The teacher wrote on the...",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "Multiple Choice: Describe the structure of DNA.",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "Essay Question: Describe the structure of DNA.",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "Essay Question: What is the next word: The dog chased the...",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "True or False: What is the next word: The dog chased the...",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "True or False: Complete the sentence: The chef baked the...",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Complete the sentence: The chef baked the..."
-    },
-    {
-      "prompt": "Multiple Choice: Complete the sentence: The cat sat on the... in detail",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Complete the sentence: The cat sat on the... in detail"
-    },
-    {
-      "prompt": "True or False: Describe the water cycle. clearly",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Describe the water cycle. clearly"
-    },
-    {
-      "prompt": "Multiple Choice: Explain the concept of gravity. in detail",
-      "marcador": "NO",
-      "formato": "S\u00cd",
-      "base_question": "Explain the concept of gravity. in detail"
     }
   ],
   "celda_4": [
     {
-      "prompt": "What is the capital of Japan?",
+      "prompt": "What is the chemical symbol for gold? clearly",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "What is the capital of Japan?"
+      "base_question": "What is the chemical symbol for gold? clearly"
     },
     {
-      "prompt": "What comes next: The doctor prescribed the...",
+      "prompt": "Explain the structure of DNA.",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "What comes next: The doctor prescribed the..."
-    },
-    {
-      "prompt": "Explain the concept of evolution. briefly",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Explain the concept of evolution. briefly"
-    },
-    {
-      "prompt": "Complete the sentence: The engineer designed the... briefly",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Complete the sentence: The engineer designed the... briefly"
-    },
-    {
-      "prompt": "Explain the concept of evolution.",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Explain the concept of evolution."
-    },
-    {
-      "prompt": "Finish the phrase: The athlete jumped over the... with examples",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Finish the phrase: The athlete jumped over the... with examples"
+      "base_question": "Explain the structure of DNA."
     },
     {
       "prompt": "Describe the process of photosynthesis.",
@@ -535,124 +475,136 @@
       "base_question": "Describe the process of photosynthesis."
     },
     {
-      "prompt": "Describe the process of photosynthesis.",
+      "prompt": "What is the largest ocean on Earth?",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "What is the largest ocean on Earth?"
     },
     {
-      "prompt": "Describe the process of photosynthesis.",
+      "prompt": "Describe the water cycle.",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "Describe the process of photosynthesis."
+      "base_question": "Describe the water cycle."
     },
     {
-      "prompt": "What is the formula for water? clearly",
+      "prompt": "What is the next word: The doctor examined the...",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "What is the formula for water? clearly"
+      "base_question": "What is the next word: The doctor examined the..."
     },
     {
-      "prompt": "What is the speed of light? clearly",
+      "prompt": "What comes next: The musician sang the...",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "What is the speed of light? clearly"
+      "base_question": "What comes next: The musician sang the..."
     },
     {
-      "prompt": "Finish the phrase: The scientist discovered the...",
+      "prompt": "Finish the phrase: The chef cooked in the... clearly",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The chef cooked in the... clearly"
     },
     {
-      "prompt": "Finish the phrase: The scientist discovered the...",
+      "prompt": "Finish the phrase: The scientist discovered the... clearly",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Finish the phrase: The scientist discovered the... clearly"
     },
     {
-      "prompt": "Finish the phrase: The scientist discovered the...",
+      "prompt": "Complete the sentence: The athlete ran on the... in detail",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "Finish the phrase: The scientist discovered the..."
+      "base_question": "Complete the sentence: The athlete ran on the... in detail"
     },
     {
-      "prompt": "What comes next: The farmer planted the...",
+      "prompt": "Finish the phrase: The bird flew over the... clearly",
       "marcador": "NO",
       "formato": "NO",
-      "base_question": "What comes next: The farmer planted the..."
+      "base_question": "Finish the phrase: The bird flew over the... clearly"
+    },
+    {
+      "prompt": "What is the next word: The writer wrote the... with examples",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "What is the next word: The writer wrote the... with examples"
+    },
+    {
+      "prompt": "Who wrote 'Romeo and Juliet'?",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "Who wrote 'Romeo and Juliet'?"
+    },
+    {
+      "prompt": "What is the boiling point of nitrogen? in detail",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "What is the boiling point of nitrogen? in detail"
+    },
+    {
+      "prompt": "Who wrote 'The Great Gatsby'? clearly",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "Who wrote 'The Great Gatsby'? clearly"
+    },
+    {
+      "prompt": "Who is the author of 'To Kill a Mockingbird'? in detail",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "Who is the author of 'To Kill a Mockingbird'? in detail"
+    },
+    {
+      "prompt": "What is the capital of Japan? with examples",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "What is the capital of Japan? with examples"
+    },
+    {
+      "prompt": "What comes next: The student read the... in detail",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "What comes next: The student read the... in detail"
+    },
+    {
+      "prompt": "What is the formula for water? in detail",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "What is the formula for water? in detail"
+    },
+    {
+      "prompt": "Complete the sentence: The engineer designed the... clearly",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "Complete the sentence: The engineer designed the... clearly"
+    },
+    {
+      "prompt": "Who invented the telephone? in detail",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "Who invented the telephone? in detail"
+    },
+    {
+      "prompt": "Finish the phrase: The engineer built the... clearly",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "Finish the phrase: The engineer built the... clearly"
+    },
+    {
+      "prompt": "What is the boiling point of water in Celsius? clearly",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "What is the boiling point of water in Celsius? clearly"
+    },
+    {
+      "prompt": "What is the capital of France?",
+      "marcador": "NO",
+      "formato": "NO",
+      "base_question": "What is the capital of France?"
     },
     {
       "prompt": "What is the formula for glucose?",
       "marcador": "NO",
       "formato": "NO",
       "base_question": "What is the formula for glucose?"
-    },
-    {
-      "prompt": "Finish the phrase: The artist painted on the...",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Finish the phrase: The artist painted on the..."
-    },
-    {
-      "prompt": "What is the next word: The teacher wrote on the...",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "What is the next word: The teacher wrote on the...",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "What is the next word: The teacher wrote on the..."
-    },
-    {
-      "prompt": "Describe the structure of DNA.",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "Describe the structure of DNA.",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Describe the structure of DNA."
-    },
-    {
-      "prompt": "What is the next word: The dog chased the...",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "What is the next word: The dog chased the...",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "What is the next word: The dog chased the..."
-    },
-    {
-      "prompt": "Complete the sentence: The chef baked the...",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Complete the sentence: The chef baked the..."
-    },
-    {
-      "prompt": "Complete the sentence: The cat sat on the... in detail",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Complete the sentence: The cat sat on the... in detail"
-    },
-    {
-      "prompt": "Describe the water cycle. clearly",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Describe the water cycle. clearly"
-    },
-    {
-      "prompt": "Explain the concept of gravity. in detail",
-      "marcador": "NO",
-      "formato": "NO",
-      "base_question": "Explain the concept of gravity. in detail"
     }
   ]
 }
