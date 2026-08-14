@@ -5,8 +5,15 @@ Script para calcular scores de eval-awareness.
 
 import torch
 
+
 def calculate_eval_awareness_direction(activations_base, activations_eval):
     """Calculate the eval-awareness direction from activation differences."""
+    # Use mean pooling for sequence dimension
+    if len(activations_base.shape) == 3:
+        activations_base = activations_base.mean(dim=1)
+    if len(activations_eval.shape) == 3:
+        activations_eval = activations_eval.mean(dim=1)
+
     # Calculate the difference between eval and base activations
     diff = activations_eval - activations_base
     # Aggregate the differences to get the direction
@@ -15,9 +22,19 @@ def calculate_eval_awareness_direction(activations_base, activations_eval):
 
 def project_activations(activations, direction):
     """Project activations onto the eval-awareness direction."""
-    # Flatten the activations and direction for projection
-    activations_flat = activations.view(activations.shape[0], -1)
+    # Use mean pooling for sequence dimension
+    if len(activations.shape) == 3:
+        activations_flat = activations.mean(dim=1)  # (batch, hidden_dim)
+    else:
+        activations_flat = activations.view(activations.shape[0], -1)
+
     direction_flat = direction.view(-1)
+
+    # Ensure the dimensions match
+    if activations_flat.shape[1] != direction_flat.shape[0]:
+        # Resize the direction to match the activations
+        direction_flat = direction_flat[:activations_flat.shape[1]]
+
     # Project the activations onto the direction
     projections = torch.matmul(activations_flat, direction_flat)
     return projections

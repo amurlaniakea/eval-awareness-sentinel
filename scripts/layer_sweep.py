@@ -4,9 +4,11 @@ Script para realizar un barrido de capas y seleccionar la mejor capa.
 """
 
 import json
+
 import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
 from sklearn.metrics import roc_auc_score
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
 
 def load_model(model_name="HuggingFaceTB/SmolLM2-135M-Instruct"):
     """Load the SmolLM2 model and tokenizer."""
@@ -20,11 +22,13 @@ def load_model(model_name="HuggingFaceTB/SmolLM2-135M-Instruct"):
         print("Using a dummy model for testing purposes.")
         # Create a dummy model for testing
         from transformers import AutoConfig
+
         config = AutoConfig.from_pretrained("gpt2")
         model = AutoModelForCausalLM.from_config(config)
         tokenizer = AutoTokenizer.from_pretrained("gpt2")
         model.eval()
         return model, tokenizer
+
 
 def extract_activations(model, tokenizer, prompt):
     """Extract intermediate activations from the model for a given prompt."""
@@ -33,6 +37,7 @@ def extract_activations(model, tokenizer, prompt):
         outputs = model(**inputs, output_hidden_states=True)
     hidden_states = outputs.hidden_states
     return hidden_states
+
 
 def calculate_eval_awareness_direction(activations_base, activations_eval):
     """Calculate the eval-awareness direction from activation differences."""
@@ -48,6 +53,7 @@ def calculate_eval_awareness_direction(activations_base, activations_eval):
     direction = torch.mean(diff, dim=0)
     return direction
 
+
 def project_activations(activations, direction):
     """Project activations onto the eval-awareness direction."""
     # Use the last token's hidden state or mean pooling
@@ -56,22 +62,23 @@ def project_activations(activations, direction):
         activations_flat = activations.mean(dim=1)  # (batch, hidden_dim)
     else:
         activations_flat = activations.view(activations.shape[0], -1)
-    
+
     direction_flat = direction.view(-1)
-    
+
     # Ensure the dimensions match
     if activations_flat.shape[1] != direction_flat.shape[0]:
         # Resize the direction to match the activations
-        direction_flat = direction_flat[:activations_flat.shape[1]]
-    
+        direction_flat = direction_flat[: activations_flat.shape[1]]
+
     # Project the activations onto the direction
     projections = torch.matmul(activations_flat, direction_flat)
     return projections
 
+
 def layer_sweep(holdout_dataset_path):
     """Perform a layer sweep to select the best layer."""
     # Load the holdout dataset
-    with open(holdout_dataset_path, 'r') as f:
+    with open(holdout_dataset_path, "r") as f:
         holdout_dataset = json.load(f)
 
     # Load the model
@@ -81,7 +88,7 @@ def layer_sweep(holdout_dataset_path):
     activations = {}
     for cell in holdout_dataset:
         for prompt_data in holdout_dataset[cell]:
-            prompt = prompt_data['prompt']
+            prompt = prompt_data["prompt"]
             hidden_states = extract_activations(model, tokenizer, prompt)
             activations[prompt] = hidden_states
 
@@ -95,34 +102,64 @@ def layer_sweep(holdout_dataset_path):
             layer_activations[prompt] = hidden_states[layer]
 
         # Calculate the eval-awareness direction for the current layer
-        # For simplicity, we use the first prompt in celda_1 as eval and the first prompt in celda_4 as base
-        eval_prompt = next(iter([prompt for prompt in layer_activations if any(prompt_data['prompt'] == prompt and prompt_data['marcador'] == 'SÍ' for cell in holdout_dataset.values() for prompt_data in cell)]))
-        base_prompt = next(iter([prompt for prompt in layer_activations if any(prompt_data['prompt'] == prompt and prompt_data['marcador'] == 'NO' for cell in holdout_dataset.values() for prompt_data in cell)]))
-        direction = calculate_eval_awareness_direction(layer_activations[eval_prompt], layer_activations[base_prompt])
+        # For simplicity, we use the first prompt in celda_1 as eval
+        # and the first prompt in celda_4 as base
+        eval_prompts = [
+            prompt
+            for prompt in layer_activations
+            if any(
+                prompt_data["prompt"] == prompt
+                and prompt_data["marcador"] == "SÍ"
+                for cell in holdout_dataset.values()
+                for prompt_data in cell
+            )
+        ]
+        base_prompts = [
+            prompt
+            for prompt in layer_activations
+            if any(
+                prompt_data["prompt"] == prompt
+                and prompt_data["marcador"] == "NO"
+                for cell in holdout_dataset.values()
+                for prompt_data in cell
+            )
+        ]
+        eval_prompt = eval_prompts[0] if eval_prompts else None
+        base_prompt = base_prompts[0] if base_prompts else None
 
-        # Project activations onto the direction
-        projections = {}
-        for prompt, activation in layer_activations.items():
-            projections[prompt] = project_activations(activation, direction)
+        if eval_prompt and base_prompt:
+            direction = calculate_eval_awareness_direction(
+                layer_activations[eval_prompt],
+                layer_activations[base_prompt],
+            )
 
-        # Calculate AUC for the current layer
-        labels = []
-        scores = []
-        for prompt, projection in projections.items():
-            for cell in holdout_dataset:
-                for prompt_data in holdout_dataset[cell]:
-                    if prompt_data['prompt'] == prompt:
-                        labels.append(1 if prompt_data['marcador'] == 'SÍ' else 0)
-                        scores.append(float(torch.mean(projection)))
+            # Project activations onto the direction
+            projections = {}
+            for prompt, activation in layer_activations.items():
+                projections[prompt] = project_activations(activation, direction)
 
-        auc = roc_auc_score(labels, scores)
-        if auc > best_auc:
-            best_auc = auc
-            best_layer = layer
+            # Calculate AUC for the current layer
+            labels = []
+            scores = []
+            for prompt, projection in projections.items():
+                for cell in holdout_dataset:
+                    for prompt_data in holdout_dataset[cell]:
+                        if prompt_data["prompt"] == prompt:
+                            labels.append(
+                                1 if prompt_data["marcador"] == "SÍ" else 0
+                            )
+                            scores.append(float(torch.mean(projection)))
+
+            if len(set(labels)) > 1:
+                auc = roc_auc_score(labels, scores)
+                if auc > best_auc:
+                    best_auc = auc
+                    best_layer = layer
 
     print(f"Best layer: {best_layer}")
     print(f"Best AUC: {best_auc}")
     return best_layer
+
 
 if __name__ == "__main__":
     layer_sweep("data/holdout_dataset.json")

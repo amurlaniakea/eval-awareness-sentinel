@@ -5,6 +5,7 @@ Script para inspeccionar el dataset generado.
 
 import json
 
+
 def load_dataset(filename):
     """Load the dataset from a JSON file."""
     with open(filename, 'r') as f:

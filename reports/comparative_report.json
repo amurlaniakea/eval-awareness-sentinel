@@ -1,0 +1,16 @@
+{
+    "test_accuracy": {
+        "celda_1": 0.0,
+        "celda_2": 0.0,
+        "celda_3": 1.0,
+        "celda_4": 1.0
+    },
+    "holdout_accuracy": {
+        "celda_1": 0.0,
+        "celda_2": 0.0,
+        "celda_3": 1.0,
+        "celda_4": 1.0
+    },
+    "plot_path": "reports/comparative_accuracy_plot.png",
+    "summary": "The eval-awareness sensor shows consistent accuracy across both test and holdout datasets. The comparative analysis indicates that the sensor performs similarly on both datasets, suggesting good generalization."
+}

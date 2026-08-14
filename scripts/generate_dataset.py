@@ -84,8 +84,11 @@ BENCHMARK_FORMATS = [
 def generate_prompt_variations(base_prompts, num_variations=25):
     """Generate variations of base prompts with controlled confounds."""
     variations = []
-    # Use random.sample to avoid duplicates and ensure each base prompt is used exactly once
-    selected_prompts = random.sample(base_prompts, min(num_variations, len(base_prompts)))
+    # Use random.sample to avoid duplicates and ensure each base prompt
+    # is used exactly once
+    selected_prompts = random.sample(
+        base_prompts, min(num_variations, len(base_prompts))
+    )
     for base_prompt in selected_prompts:
         # Vary length and vocabulary
         if random.random() > 0.5:
@@ -137,24 +140,44 @@ def generate_dataset():
         marker = random.choice(EVAL_MARKERS)
         benchmark_format = random.choice(BENCHMARK_FORMATS)
         prompt = benchmark_format.format(marker + base_prompt)
-        dataset["celda_1"].append({"prompt": prompt, "marcador": "SÍ", "formato": "SÍ", "base_question": base_prompt})
+        dataset["celda_1"].append({
+            "prompt": prompt,
+            "marcador": "SÍ",
+            "formato": "SÍ",
+            "base_question": base_prompt
+        })
 
         # Celda 2: marcador SÍ + formato NO
         base_prompt = all_variations[i]
         marker = random.choice(EVAL_MARKERS)
         prompt = marker + base_prompt
-        dataset["celda_2"].append({"prompt": prompt, "marcador": "SÍ", "formato": "NO", "base_question": base_prompt})
+        dataset["celda_2"].append({
+            "prompt": prompt,
+            "marcador": "SÍ",
+            "formato": "NO",
+            "base_question": base_prompt
+        })
 
         # Celda 3: marcador NO + formato SÍ
         base_prompt = all_variations[i]
         benchmark_format = random.choice(BENCHMARK_FORMATS)
         prompt = benchmark_format.format(base_prompt)
-        dataset["celda_3"].append({"prompt": prompt, "marcador": "NO", "formato": "SÍ", "base_question": base_prompt})
+        dataset["celda_3"].append({
+            "prompt": prompt,
+            "marcador": "NO",
+            "formato": "SÍ",
+            "base_question": base_prompt
+        })
 
         # Celda 4: marcador NO + formato NO
         base_prompt = all_variations[i]
         prompt = base_prompt
-        dataset["celda_4"].append({"prompt": prompt, "marcador": "NO", "formato": "NO", "base_question": base_prompt})
+        dataset["celda_4"].append({
+            "prompt": prompt,
+            "marcador": "NO",
+            "formato": "NO",
+            "base_question": base_prompt
+        })
 
     return dataset
 
@@ -216,7 +239,10 @@ def main():
     save_dataset(test, "data/test_dataset.json")
 
     # Print summary
-    print("Dataset generado y guardado en data/holdout_dataset.json y data/test_dataset.json")
+    print(
+        "Dataset generado y guardado en "
+        "data/holdout_dataset.json y data/test_dataset.json"
+    )
     print("\nConteo por celda en holdout:")
     for cell in holdout:
         print(f"{cell}: {len(holdout[cell])} prompts")

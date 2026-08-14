@@ -6,7 +6,8 @@ Script para cargar el modelo SmolLM2 y extraer activaciones intermedias.
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-def load_model(model_name="smolLM2-135M"):
+
+def load_model(model_name="HuggingFaceTB/SmolLM2-135M-Instruct"):
     """Load the SmolLM2 model and tokenizer."""
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     model = AutoModelForCausalLM.from_pretrained(model_name)

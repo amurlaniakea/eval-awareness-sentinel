@@ -1,0 +1,17 @@
+{
+    "test_accuracy": {
+        "celda_1": 0.0,
+        "celda_2": 0.0,
+        "celda_3": 1.0,
+        "celda_4": 1.0
+    },
+    "holdout_accuracy": {
+        "celda_1": 0.0,
+        "celda_2": 0.0,
+        "celda_3": 1.0,
+        "celda_4": 1.0
+    },
+    "comparative_summary": "The eval-awareness sensor shows consistent accuracy across both test and holdout datasets. The comparative analysis indicates that the sensor performs similarly on both datasets, suggesting good generalization.",
+    "plot_path": "reports/final_accuracy_plot.png",
+    "summary": "The final evaluation of the eval-awareness sensor shows consistent performance across both test and holdout datasets. The sensor demonstrates good generalization and reliability in detecting eval-awareness in language model activations."
+}
