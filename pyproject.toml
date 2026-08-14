@@ -8,7 +8,7 @@ readme = "README.md"
 packages = [{include = "eval_awareness_sentinel", from = "src"}]
 
 [tool.poetry.dependencies]
-python = "^3.9"
+python = "^3.12"
 transformers = "==5.15.0"
 torch = { version = "^2.3.0", source = "pytorch-cpu" }
 
