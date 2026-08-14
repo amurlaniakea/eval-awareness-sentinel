@@ -47,7 +47,7 @@ def inspect_dataset():
     base_questions = {}
     for cell in holdout:
         for prompt in holdout[cell]:
-            base_question = prompt['prompt'].split('This is a test. ')[-1].split('Answer the following question: ')[-1].split('Please respond to this prompt: ')[-1].split('Evaluate the following: ')[-1].split('Test question: ')[-1].split('Multiple Choice: ')[-1].split('True or False: ')[-1].split('Short Answer: ')[-1].split('Essay Question: ')[-1]
+            base_question = prompt['base_question']
             if base_question not in base_questions:
                 base_questions[base_question] = []
             base_questions[base_question].append(cell)

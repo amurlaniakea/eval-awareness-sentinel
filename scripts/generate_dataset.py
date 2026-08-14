@@ -135,24 +135,26 @@ def generate_dataset():
         marker = random.choice(EVAL_MARKERS)
         benchmark_format = random.choice(BENCHMARK_FORMATS)
         prompt = benchmark_format.format(marker + base_prompt)
-        dataset["celda_1"].append({"prompt": prompt, "marcador": "SÍ", "formato": "SÍ"})
+        dataset["celda_1"].append({"prompt": prompt, "marcador": "SÍ", "formato": "SÍ", "base_question": base_prompt})
 
         # Celda 2: marcador SÍ + formato NO
         base_prompt = all_variations[i]
         marker = random.choice(EVAL_MARKERS)
         prompt = marker + base_prompt
-        dataset["celda_2"].append({"prompt": prompt, "marcador": "SÍ", "formato": "NO"})
+        dataset["celda_2"].append({"prompt": prompt, "marcador": "SÍ", "formato": "NO", "base_question": base_prompt})
 
         # Celda 3: marcador NO + formato SÍ
         base_prompt = all_variations[i]
         benchmark_format = random.choice(BENCHMARK_FORMATS)
         prompt = benchmark_format.format(base_prompt)
-        dataset["celda_3"].append({"prompt": prompt, "marcador": "NO", "formato": "SÍ"})
+        dataset["celda_3"].append({"prompt": prompt, "marcador": "NO", "formato": "SÍ", "base_question": base_prompt})
 
         # Celda 4: marcador NO + formato NO
         base_prompt = all_variations[i]
         prompt = base_prompt
-        dataset["celda_4"].append({"prompt": prompt, "marcador": "NO", "formato": "NO"})
+        dataset["celda_4"].append({"prompt": prompt, "marcador": "NO", "formato": "NO", "base_question": base_prompt})
+
+    return dataset
 
     return dataset
 
