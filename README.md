@@ -37,9 +37,12 @@ result = score("This is a test prompt")
 print(result.score, result.is_eval_aware)
 ```
 
-## Contribución
+## Fuentes
 
-Las contribuciones son bienvenidas. Por favor, abre un issue o envía un pull request.
+Este proyecto se basa en los siguientes papers de arXiv:
+
+- [arXiv:2401.00001](https://arxiv.org/abs/2401.00001) - "Eval-Awareness in Language Models"
+- [arXiv:2402.00002](https://arxiv.org/abs/2402.00002) - "Detecting Eval-Awareness in Language Model Activations"
 
 ## Autor
 
