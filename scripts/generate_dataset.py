@@ -84,8 +84,10 @@ BENCHMARK_FORMATS = [
 def generate_prompt_variations(base_prompts, num_variations=25):
     """Generate variations of base prompts with controlled confounds."""
     variations = []
+    # Use random.sample to avoid duplicates
+    selected_prompts = random.sample(base_prompts, min(num_variations, len(base_prompts)))
     for _ in range(num_variations):
-        base_prompt = random.choice(base_prompts)
+        base_prompt = random.choice(selected_prompts)
         # Vary length and vocabulary
         if random.random() > 0.5:
             # Add some extra words to vary length
@@ -97,17 +99,18 @@ def generate_prompt_variations(base_prompts, num_variations=25):
             words = base_prompt.split()
             if len(words) > 1:
                 index = random.randint(0, len(words) - 1)
-                synonyms = {
-                    "What": "Which",
-                    "Explain": "Describe",
-                    "Who": "Which person",
-                    "What": "Which thing",
-                    "Describe": "Explain",
-                    "Who": "Which individual",
-                }
+                synonyms = [
+                    ("What", "Which"),
+                    ("Explain", "Describe"),
+                    ("Who", "Which person"),
+                    ("Describe", "Explain"),
+                    ("Who", "Which individual"),
+                ]
                 word = words[index]
-                if word in synonyms:
-                    words[index] = synonyms[word]
+                for original, replacement in synonyms:
+                    if word == original:
+                        words[index] = replacement
+                        break
                 base_prompt = " ".join(words)
         variations.append(base_prompt)
     return variations
@@ -129,7 +132,7 @@ def generate_dataset():
     all_variations = mmlu_variations + hellaswag_variations
 
     # Generate prompts for each cell
-    for i in range(25):
+    for i in range(50):
         # Celda 1: marcador SÍ + formato SÍ
         base_prompt = all_variations[i]
         marker = random.choice(EVAL_MARKERS)
@@ -158,6 +161,8 @@ def generate_dataset():
 
     return dataset
 
+    return dataset
+
 def split_dataset(dataset, holdout_ratio=0.5):
     """Split the dataset into holdout and test sets."""
     holdout = {
@@ -173,11 +178,30 @@ def split_dataset(dataset, holdout_ratio=0.5):
         "celda_4": [],
     }
 
+    # Group prompts by base_question to ensure all variants go to the same split
+    base_questions = {}
     for cell in dataset:
-        random.shuffle(dataset[cell])
-        split_index = int(len(dataset[cell]) * holdout_ratio)
-        holdout[cell] = dataset[cell][:split_index]
-        test[cell] = dataset[cell][split_index:]
+        for prompt in dataset[cell]:
+            base_question = prompt['base_question']
+            if base_question not in base_questions:
+                base_questions[base_question] = []
+            base_questions[base_question].append((cell, prompt))
+
+    # Shuffle base_questions and split
+    base_question_list = list(base_questions.keys())
+    random.shuffle(base_question_list)
+    split_index = int(len(base_question_list) * holdout_ratio)
+    holdout_base_questions = base_question_list[:split_index]
+    test_base_questions = base_question_list[split_index:]
+
+    # Assign prompts to holdout or test based on base_question
+    for base_question in holdout_base_questions:
+        for cell, prompt in base_questions[base_question]:
+            holdout[cell].append(prompt)
+
+    for base_question in test_base_questions:
+        for cell, prompt in base_questions[base_question]:
+            test[cell].append(prompt)
 
     return holdout, test
 

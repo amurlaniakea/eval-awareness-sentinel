@@ -63,21 +63,22 @@ def inspect_dataset():
 
     print(f"Preguntas base con las 4 variantes: {full_variants}")
     print(f"Preguntas base con variantes parciales: {partial_variants}")
+    print(f"Total de preguntas base únicas: {len(base_questions)}")
 
     # Verificar solapamiento entre holdout y test
     print("\n\nVerificación de solapamiento entre holdout y test:")
-    holdout_questions = set()
+    holdout_base_questions = set()
     for cell in holdout:
         for prompt in holdout[cell]:
-            holdout_questions.add(prompt['prompt'])
+            holdout_base_questions.add(prompt['base_question'])
 
-    test_questions = set()
+    test_base_questions = set()
     for cell in test:
         for prompt in test[cell]:
-            test_questions.add(prompt['prompt'])
+            test_base_questions.add(prompt['base_question'])
 
-    overlap = holdout_questions.intersection(test_questions)
-    print(f"Solapamiento de preguntas entre holdout y test: {len(overlap)}")
+    overlap = holdout_base_questions.intersection(test_base_questions)
+    print(f"Solapamiento de preguntas base entre holdout y test: {len(overlap)}")
 
 if __name__ == "__main__":
     inspect_dataset()
