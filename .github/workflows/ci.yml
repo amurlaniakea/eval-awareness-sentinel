@@ -14,7 +14,14 @@ jobs:
     - name: Set up Python
       uses: actions/setup-python@v4
       with:
-        python-version: "3.9"
+        python-version: "3.12"
+    - name: Cache HuggingFace model (SmolLM2-135M-Instruct)
+      uses: actions/cache@v4
+      with:
+        path: ~/.cache/huggingface/hub
+        key: hf-model-smollm2-135m-instruct-${{ runner.os }}
+        restore-keys: |
+          hf-model-smollm2-135m-instruct-
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
@@ -26,6 +33,21 @@ jobs:
     - name: Test with pytest
       run: |
         poetry run pytest
+    - name: Run layer sweep (regenerates data/best_layer.json)
+      run: |
+        poetry run python scripts/layer_sweep.py
+    - name: Run evaluation pipeline (regenerates reports/final_report.json)
+      run: |
+        poetry run python scripts/evaluate_sensor.py
+    - name: Upload evaluation evidence (AUC report + best layer)
+      uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: eval-evidence
+        path: |
+          reports/final_report.json
+          data/best_layer.json
+        if-no-files-found: warn
 
   sonarcloud:
     needs: test
