@@ -29,8 +29,6 @@ data/best_layer.json, que es leído por core.initialize_sensor().
 
 import json
 
-from sklearn.metrics import roc_auc_score
-
 from eval_awareness_sentinel.model import extract_activations, load_model
 from eval_awareness_sentinel.scorer import (
     calculate_eval_awareness_direction,
@@ -38,6 +36,7 @@ from eval_awareness_sentinel.scorer import (
     mean_pool_activation,
     project_activations,
 )
+from sklearn.metrics import roc_auc_score
 
 HOLDOUT_PATH = "data/holdout_dataset.json"
 OUTPUT_PATH = "data/best_layer.json"

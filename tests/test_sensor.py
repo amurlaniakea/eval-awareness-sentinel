@@ -23,7 +23,6 @@
 
 import pytest
 import torch
-
 from eval_awareness_sentinel.core import (
     EvalAwarenessScore,
     initialize_sensor,

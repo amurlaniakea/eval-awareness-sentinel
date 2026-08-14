@@ -35,10 +35,9 @@ con SOLO números (sin campo summary narrado).
 
 import json
 
-from sklearn.metrics import roc_auc_score
-
 from eval_awareness_sentinel import core
 from eval_awareness_sentinel.core import score
+from sklearn.metrics import roc_auc_score
 
 TEST_DATASET_PATH = "data/test_dataset.json"
 REPORT_PATH = "reports/final_report.json"
